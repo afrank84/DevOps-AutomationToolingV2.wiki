@@ -35,6 +35,6 @@ To run the script, follow these steps:
 2. Save the file with a `.ps1` extension, for example, `Get-BluetoothDevices.ps1`.
 3. Open PowerShell with administrative privileges.
 4. Navigate to the directory where you saved the script.
-5. Run the script by typing `.\Get-BluetoothDevices.ps1`.
+5. Run the script by typing `.\Get‐ListOfAllBluetoothDevicesConnected.ps1`.
 
 Make sure to run PowerShell as an administrator to ensure it has the necessary permissions to access device information.
