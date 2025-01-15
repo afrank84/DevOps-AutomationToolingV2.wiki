@@ -1,0 +1,72 @@
+### Sidebar.md Content ###
+- **.**
+  - [README](README.md)
+  - [sidebar](sidebar.md)
+- **General**
+- **Linux**
+- **Email**
+- **.git**
+- **.git/info**
+- **.git/refs**
+- **.git/refs/heads**
+- **.git/refs/tags**
+- **.git/refs/remotes**
+- **.git/refs/remotes/origin**
+- **.git/logs**
+- **.git/logs/refs**
+- **.git/logs/refs/heads**
+- **.git/logs/refs/remotes**
+- **.git/logs/refs/remotes/origin**
+- **.git/hooks**
+- **.git/branches**
+- **.git/objects**
+- **.git/objects/info**
+- **.git/objects/pack**
+- **Excel**
+- **Input_Manipulation**
+- **Forms**
+- **.github**
+- **.github/workflows**
+- **Atlassian**
+- **Atlassian/Issues**
+- **Atlassian/Backups**
+  - [ReadMe](Atlassian/Backups/ReadMe.md)
+- **Atlassian/Security**
+- **Atlassian/Filters**
+- **Atlassian/Comments**
+- **Atlassian/Attachments**
+  - [ReadMe](Atlassian/Attachments/ReadMe.md)
+- **Scrappers**
+- **SnapDownloader**
+- **Pcloud**
+- **ScriptRunner**
+- **Journal**
+- **Redmine**
+- **RSS**
+- **Github**
+  - [Get-GitHubUserInformationViaApi_README](Github/Get-GitHubUserInformationViaApi_README.md)
+- **Airtable**
+- **Database**
+- **Minecraft**
+- **Install**
+- **MetaData**
+- **Encryption**
+- **Stocks**
+- **Outlook**
+- **Data**
+- **Philips_Hue_Lights**
+  - [PythonReadMe](Philips_Hue_Lights/PythonReadMe.md)
+  - [JsReadme](Philips_Hue_Lights/JsReadme.md)
+- **Steam**
+- **Steam/ARMA_CWA**
+- **Artifactory**
+- **YouTube**
+- **Browsers**
+- **Networking**
+- **SSH**
+- **.docs**
+  - [toc](.docs/toc.md)
+- **Conversion**
+  - [Convert-CsvToJson](Conversion/Convert-CsvToJson.md)
+- **YAML**
+- **Portainer**
